@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-inter);
+  background-color: #0a0a0a;
+  color: #fafafa;
+  overflow-x: hidden;
+}
+
+/* Custom select styles */
+select {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #fafafa;
+}
+
+select option {
+  background-color: #141414;
+  color: #fafafa;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .glassmorphism {
+    background: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(201, 168, 106, 0.2);
+  }
+  .gold-gradient {
+    background: linear-gradient(135deg, #C9A86A 0%, #D4B87A 50%, #C9A86A 100%);
+  }
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #C9A86A 0%, #D4B87A 50%, #C9A86A 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
