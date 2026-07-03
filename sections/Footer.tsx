@@ -46,11 +46,15 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <span>📞</span>
-                <a href="tel:+918012345678" className="hover:text-gold transition-colors">+91 80 1234 5678</a>
+                <a href="tel:+919547951502" className="hover:text-gold transition-colors">+91 95479 51502</a>
+              </li>
+              <li className="flex items-center gap-2">
+                <span>💬</span>
+                <a href="https://wa.me/918147476911" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">+91 81474 76911 (WhatsApp)</a>
               </li>
               <li className="flex items-center gap-2">
                 <span>✉️</span>
-                <a href="mailto:sales@sobhaoneworld.com" className="hover:text-gold transition-colors">sales@sobhaoneworld.com</a>
+                <a href="mailto:mrunalini.estates@gmail.com" className="hover:text-gold transition-colors">mrunalini.estates@gmail.com</a>
               </li>
             </ul>
           </div>

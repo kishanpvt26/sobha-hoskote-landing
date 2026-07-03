@@ -46,7 +46,7 @@ function ThankYouContent() {
 🏠 Configuration: ${configuration || 'Not provided'}
 ⏳ Timeline: ${timeline || 'Not provided'}
       `);
-      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=kishanpvt26@gmail.com&su=${emailSubject}&body=${emailBody}`;
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=mrunalini.estates@gmail.com&su=${emailSubject}&body=${emailBody}`;
 
       // Open WhatsApp first
       setTimeout(() => {
@@ -105,7 +105,7 @@ function ThankYouContent() {
           
           <div className="flex flex-wrap justify-center gap-4">
             <Link
-              href="tel:+918147476911"
+              href="tel:+919547951502"
               className="gold-gradient px-8 py-4 rounded-xl font-semibold text-black hover:shadow-gold transition-all inline-flex items-center gap-2"
             >
               📞 Call Sales Team
